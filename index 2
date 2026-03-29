@@ -1,0 +1,45 @@
+<!--
+1) Start the HTML document with `<!DOCTYPE html>` to indicate this is an HTML5 page.
+
+2) Open the `<html>` tag to wrap the entire webpage content.
+
+3) Inside the `<head>` section:
+   a) Add `<meta charset="utf-8">` to support most characters and symbols.
+   b) Add `<meta name="viewport" content="width=device-width">` to make the page responsive on mobile devices.
+   c) Set the browser tab title using `<title>replit</title>`.
+   d) Link an external CSS file using `<link href="style.css" rel="stylesheet" type="text/css" />`.
+
+4) Inside the `<body>` section:
+   a) Add a comment explaining the purpose of the content.
+
+5) Use different HTML formatting tags to style the same sentence:
+
+   a) `<b>` makes the text bold (visual styling only).
+      Then use `<br>` to move to the next line.
+
+   b) `<strong>` also makes text bold, but it gives strong importance (semantic meaning).
+      Then use `<br>`.
+
+   c) `<i>` makes the text italic (visual styling only).
+      Then use `<br>`.
+
+   d) `<em>` makes text italic, but it adds emphasis (semantic meaning).
+      Then use `<br>`.
+
+   e) `<mark>` highlights the text (as if marked with a highlighter).
+      Then use `<br>`.
+
+   f) `<small>` makes the text smaller than normal.
+      Then use `<br>`.
+
+   g) `<del>` shows deleted text by adding a strikethrough line.
+      Then use `<br>`.
+
+   h) Use `<sup>` to show superscript text (raised up).
+      Use `<sub>` to show subscript text (lowered down).
+      Then use `<br>` to move to the next line.
+
+6) Close the `<body>` tag.
+
+7) Close the `<html>` tag to end the document.
+--
